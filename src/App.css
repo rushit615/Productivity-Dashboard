@@ -1,42 +1,71 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family:gilroy;
+}
+html,
+    body{
+    height:100%;
+    width:100%;
+    background: var(--pri);
+}
+.blurred {
+  filter: blur(6px);
+  pointer-events: none;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+
+#main{
+  width: 100%;
+  height: 100%;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+:root{
+  --pri:#696e92;
+  --sec:#DCD6F7;
+  --ter:#A6B1E1;
+  --forth:#424874;
+
+}
+.all-Cards{
+  width: 100%;
+  height: 80%;
+padding-top: 20px;
+padding-left: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.all-Cards div{
+  width: 270px;
+  height: 350px;
+  background: var(--ter);
+  position: relative;
+  border-radius: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.all-Cards div span{
+  position: absolute;
+  bottom: 10px;
+  right: 30px;
+  border-radius: 20px;
+  
 }
+.all-Cards img{
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  pointer-events: none;
 
-.card {
-  padding: 2em;
 }
-
-.read-the-docs {
-  color: #888;
+.all-Cards span{
+  color: var(--forth);
+  font-size: larger;
+  font-weight: bold;
+  scale: 1.4;
+}
+.hi{
+  display: none;
 }

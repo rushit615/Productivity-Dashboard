@@ -1,0 +1,12 @@
+.Daily-visible{
+
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    background: #356c92;
+
+    left:10%;
+    top: 10%;
+    z-index: 2;
+  
+}
