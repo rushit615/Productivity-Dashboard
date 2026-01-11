@@ -31,18 +31,19 @@ const TodoList = (props) => {
   }
 
   function deleteHandler(e) {
-    // console.log(e.target.id);
+    console.log(e.target.id);
     
-    // var updatedTodo = Todo.filter((task) =>task.id != e.target.id);
-    // setTodo(updatedTodo);
-    //  localStorage.setItem(
-    //   "todo",
-    //   JSON.stringify(updatedTodo)
-    // );
+    var updatedTodo = Todo.filter((task) =>task.id != e.target.id);
+    setTodo(updatedTodo);
+     localStorage.setItem(
+      "todo",
+      JSON.stringify(updatedTodo)
+    );
   }
 
   return (
     <>
+    <div className="todo-visible2"></div>
       <div className="todo-visible">
         <div className="title">
           <p>Make your day Organised</p>

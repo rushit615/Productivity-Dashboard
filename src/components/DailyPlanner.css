@@ -1,12 +1,101 @@
-.Daily-visible{
+:root {
+  --pri: #696e92;
+  --sec: #c7c0e6;
+  --ter: #a6b1e1;
+  --forth: #343c75;
+}
+.Daily-planner {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  background-color: var(--sec);
+  border-radius: 10px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+}
+.close-btn button {
+  font-size: 15px;
+  border-radius: 8px;
+  padding: 8px 13px;
+  background-image: linear-gradient(var(--forth), var(--forth));
+  color: var(--sec);
+  transition: all 0.1s ease-in-out;
 
-    position: absolute;
-    width: 80%;
-    height: 80%;
-    background: #356c92;
+  box-shadow: 2px 3px 25px #394496;
+  border: none;
+  outline: none;
+}
+.close-btn button:active {
+  scale: 0.97;
+  background-image: radial-gradient(var(--forth), #252a52);
+  color: rgb(230, 92, 92);
+}
+.Daily-planner .daily-header {
+  width: 100%;
+  height: 13%;
+  position: relative;
+}
 
-    left:10%;
-    top: 10%;
-    z-index: 2;
-  
+.daily-header .daily-title p{
+  font-size: 40px;
+  font-weight: 500;
+  color: var(--forth);
+ text-align: left;
+ padding: 10px 30px;
+text-shadow: 3px 3px 20px #8188be;
+}
+.daily-content-wrapper{
+    width: 94%;
+    height: 82%;
+    border-radius: 10px;
+    background: var(--pri);
+    margin: 0px 3% 5% 3%;
+    overflow: auto;
+}
+
+.daily-content-wrapper .daily-tasks{
+width: 100%;
+height: 100%;
+display: flex;
+flex-wrap: wrap;
+justify-content: flex-start;
+align-content: flex-start;
+
+}
+
+.task{
+    
+    width: 48%;
+    height: 13%;
+     flex: 0 0 auto;
+     background: var(--ter);
+     border-radius: 6px;
+ margin: 15px 0 0 15px;
+}
+.task p{
+    
+    color: var(--forth);
+    padding: 5px 0 0 5px;
+    font-size: 10px;
+    text-align: left;
+}
+.task .title{
+  border: none;
+  outline: none;
+  background-color: #979ed1;
+  width: 90%;
+  margin: 5px 25px;
+ height: 35px;
+ border-radius: 6px;
+   font-size: 20px;
+   font-weight: 600;
+   color: var(--forth);
+   padding-left: 40px;
 }
