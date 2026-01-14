@@ -62,7 +62,7 @@ const Motivation = () => {
     <>
       <div className="moti-container"></div>
       <div className="moti-container2">
-    <div className="close-btn" onClick={() => setisFpActive(false)}>
+    <div className="close-btn-m" onClick={() => setisFpActive(false)}>
             <button>&#10005;</button>
           </div>
         <div className="header">

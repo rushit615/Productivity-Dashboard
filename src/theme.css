@@ -1,0 +1,14 @@
+
+:root{
+  --pri:#696e92;
+  --sec:#DCD6F7;
+  --ter:#A6B1E1;
+  --forth:#424874;
+
+}
+body[data-theme="dark"] {
+  /* Dark theme variables */
+  --color-background: #000000;
+  --color-text: #ffffff;
+  --color-primary: #8FBC8F;
+}

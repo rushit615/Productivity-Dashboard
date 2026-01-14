@@ -1,42 +1,82 @@
-*{
-    padding:0;
-    margin:0;
-    box-sizing: border-box;
-    font-family:gilroy;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
 }
 html,
-    body{
-    height:100%;
-    width:100%;
-    background: var(--pri);
+body {
+  height: 100%;
+  width: 100%;
+  background: var(--pri);
 }
 .blurred {
-  filter: blur(6px);
+  filter: blur(20px);
   pointer-events: none;
 }
-
-
-#main{
+.nav {
+  width: 100%;
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--sec);
+  border-radius: 10px;
+}
+.nav p {
+  padding-left: 5%;
+  text-align: start;
+  font-size: 45px;
+  color: var(--forth);
+}
+.nav button {
+  background-color: var(--forth);
+  border-radius: 10px;
+  width: 90px;
+  height: 50px;
+  margin-right: 50px;
+  font-size: 20px;
+  color: var(--sec);
+}
+#main {
+  margin-top: 120px;
   width: 100%;
   height: 100%;
 }
-:root{
-  --pri:#696e92;
-  --sec:#DCD6F7;
-  --ter:#A6B1E1;
-  --forth:#424874;
 
-}
-.all-Cards{
+.all-Cards {
   width: 100%;
-  height: 80%;
-padding-top: 20px;
-padding-left: 20px;
+  height: 100%;
+}
+.all-Cards .top {
+  width: 90%;
+  height: 250px;
+ 
+ 
+}
+.all-Cards .top .weather {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background-image: url(https://plus.unsplash.com/premium_photo-1664304423623-4f9d5ed90b4f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2t5fGVufDB8fDB8fHww);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-left: 6%;
+}
+
+.bottom {
+  width: 100%;
+  height: 40%;
+  padding-top: 20px;
+  padding-left: 20px;
   display: flex;
   flex-wrap: wrap;
-  gap: 30px;
+  justify-content: space-evenly;
 }
-.all-Cards div{
+.bottom div {
   width: 270px;
   height: 350px;
   background: var(--ter);
@@ -44,27 +84,22 @@ padding-left: 20px;
   border-radius: 20px;
 }
 
-.all-Cards div span{
+.bottom div span {
   position: absolute;
   bottom: 10px;
   right: 30px;
   border-radius: 20px;
-  
 }
-.all-Cards img{
+.bottom img {
   width: 100%;
   height: 100%;
   border-radius: 20px;
   object-fit: cover;
   pointer-events: none;
-
 }
-.all-Cards span{
+.bottom span {
   color: var(--forth);
   font-size: larger;
   font-weight: bold;
   scale: 1.4;
-}
-.hi{
-  display: none;
 }

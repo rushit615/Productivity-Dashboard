@@ -1,0 +1,124 @@
+.pomodoro {
+  width: 80%;
+  height: 80%;
+  background-color: var(--forth);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  border-radius: 10px;
+ 
+}
+
+.close-btn-p {
+  position: absolute;
+  right: 19px;
+  top: 19px;
+}
+.close-btn-p button {
+  border-radius: 5px;
+  font-size: 15px;
+  padding: 8px 13px;
+  background-image: linear-gradient(var(--pri), var(--pri));
+  color: var(--sec);
+  transition: all 0.1s ease-in-out;
+  
+  box-shadow: 2px 3px 25px #394496;
+  border: none;
+  outline: none;
+  transition:all .4s ease ;
+}
+.close-btn-p button:active {
+  scale: 0.97;
+  background-image: radial-gradient(var(--forth), #252a52);
+  color: rgb(230, 92, 92);
+}
+.close-btn-p button:hover{
+  box-shadow:.2px .2px 2px #5b3bcf ;
+  scale: 1.01;
+  border-radius: 20px;
+  color:lightpink;
+  transform: rotate(180deg);
+}
+
+.pomodoro .pomo-header {
+  height: 30%;
+  display: flex;
+}
+
+.pomodoro .pomo-header p{
+text-align: end;
+   width: 40%;
+   height: 45%;
+    padding-right:20px ;
+    padding-top: 30px;
+    margin: -30px -40px ;
+    color: var(--sec);
+    background-color: var(--pri);
+    border-radius: 10px;
+    border-top: 3px solid var(--forth);
+    border-left: 3px solid var(--forth);
+    border-right: 2px solid var(--sec);
+    border-bottom: 2px solid var(--sec);
+
+}
+
+.pomodoro .pomo-body{
+    width: 50%;
+    height: 60%;
+    border-radius: 10px;
+
+    background-color: var(--sec);
+    position: absolute;
+     top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+.session-status{
+    background-color: var(--pri);
+    color: var(--sec);
+    border-radius:10px ;
+    padding: 10px 50px;
+    margin-top: 5px;
+    font-size: 25px;
+}
+
+.clock{
+    width: 100%;
+    height: 50%;
+    color:var(--forth) ;
+    font-size: 200px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.controls{
+
+    width: 100%;
+    height: 15%;
+    display: flex;
+   gap: 30px;
+   margin-left:55px ;
+   padding-bottom:10px ;
+
+}
+.controls .btn{
+    padding: 10px 20px;
+    margin: 0 0 90px 20px;
+    background-color: var(--forth);
+    color: var(--sec);
+width: 140px;
+height: 100%;
+border-radius: 9px;
+font-size: 20px;
+transition: all .5s ease;
+}
+
+.btn:hover{
+  scale: 1.01;
+  box-shadow:2px 3px 5px #394496 ;
+}

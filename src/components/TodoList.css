@@ -1,9 +1,4 @@
-:root {
-  --pri: #696e92;
-  --sec: #bab3d9;
-  --ter: #a6b1e1;
-  --forth: #424874;
-}
+
 .todo-visible {
   position: absolute;
   width: 80%;
@@ -35,12 +30,12 @@ filter: blur(100px);
   
 }
 
-.close-btn {
+.close-btn-t {
   position: absolute;
   right: 15px;
   top: 15px;
 }
-.close-btn button {
+.close-btn-t button {
   font-size: 15px;
   border-radius: 8px;
   padding: 8px 13px;
@@ -52,7 +47,7 @@ background-image: linear-gradient(var(--forth), var(--forth));
   border: none;
   outline: none;
 }
-.close-btn button:active {
+.close-btn-t button:active {
   scale: 0.97;
   background-image: radial-gradient(var(--forth), #252a52);
   color: rgb(230, 92, 92);

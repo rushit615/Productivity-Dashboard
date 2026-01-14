@@ -1,9 +1,4 @@
-:root {
-  --pri: #696e92;
-  --sec: #c7c0e6;
-  --ter: #a6b1e1;
-  --forth: #343c75;
-}
+
 .Daily-planner {
   position: absolute;
   width: 80%;
@@ -15,12 +10,12 @@
   transform: translate(-50%, -50%);
   z-index: 10;
 }
-.close-btn {
+.close-btn-d {
   position: absolute;
   right: 15px;
   top: 15px;
 }
-.close-btn button {
+.close-btn-d button {
   font-size: 15px;
   border-radius: 8px;
   padding: 8px 13px;
@@ -32,7 +27,7 @@
   border: none;
   outline: none;
 }
-.close-btn button:active {
+.close-btn-d button:active {
   scale: 0.97;
   background-image: radial-gradient(var(--forth), #252a52);
   color: rgb(230, 92, 92);

@@ -1,23 +1,34 @@
-import React from 'react'
-import {useState} from 'react'
-import TodoList from './TodoList'
-import DailyPlanner from './DailyPlanner'
-import Motivation from './Motivation'
-import { FPcontext } from '../context/FullPageContext'
-import { useContext } from 'react'
+import React from "react";
+import { useState } from "react";
+import TodoList from "./TodoList";
+import DailyPlanner from "./DailyPlanner";
+import Motivation from "./Motivation";
+import PomodoroTimer from "./PomodoroTimer";
+import { FPcontext } from "../context/FullPageContext";
+import { useContext } from "react";
 
 const FullPage = (props) => {
-  const  [isActive, setisActive] = useState(true)
-  const {isFpActive,setisFpActive}=useContext(FPcontext) 
-  return (<>
-    
-     {isFpActive?
-        props.target=="todo-list" ?<TodoList />:
-        props.target=="daily-planner" ?<DailyPlanner/>:
-        props.target=="motivation"?<Motivation/>:''   :''
-      }
+  
+  const { isFpActive, setisFpActive } = useContext(FPcontext);
+  return (
+    <>
+      {isFpActive ? (
+        props.target == "todo-list" ? (
+          <TodoList />
+        ) : props.target == "daily-planner" ? (
+          <DailyPlanner />
+        ) : props.target == "motivation" ? (
+          <Motivation />
+        ) : props.target == "pomodoro-time" ? (
+          <PomodoroTimer />
+        ) : (
+          ""
+        )
+      ) : (
+        ""
+      )}
     </>
-  )
-}
+  );
+};
 
-export default FullPage
+export default FullPage;

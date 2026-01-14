@@ -54,7 +54,7 @@ localStorage.setItem("daily", JSON.stringify(allTasks));
           <div className="daily-title">
             <p>Plan Your Shit Here</p>
           </div>
-          <div className="close-btn" onClick={() => setisFpActive(false)}>
+          <div className="close-btn-d" onClick={() => setisFpActive(false)}>
             <button>Back</button>
           </div>
         </div>
