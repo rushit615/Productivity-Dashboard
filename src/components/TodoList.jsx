@@ -50,8 +50,8 @@ const TodoList = (props) => {
         </div>
         <div onClick={()=>
           setisFpActive(false)
-        } className="close-btn-t">
-          <button>Back</button>
+        } className="close-btn-p">
+          <button>&#10005;</button>
         </div>
         <div className="todo-content">
           <div className="create-task">

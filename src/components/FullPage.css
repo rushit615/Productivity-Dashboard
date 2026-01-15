@@ -6,10 +6,12 @@
 }
 html,
     body{
-    height:100%;
-    width:100%;
-}
+        margin-top: 40%;
+        height:100%;
+        width:100%;
+    }
+    
+    div{
 
-div{
     position: relative;
 }

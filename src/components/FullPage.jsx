@@ -11,7 +11,7 @@ const FullPage = (props) => {
   
   const { isFpActive, setisFpActive } = useContext(FPcontext);
   return (
-    <>
+    <div>
       {isFpActive ? (
         props.target == "todo-list" ? (
           <TodoList />
@@ -27,7 +27,7 @@ const FullPage = (props) => {
       ) : (
         ""
       )}
-    </>
+    </div>
   );
 };
 

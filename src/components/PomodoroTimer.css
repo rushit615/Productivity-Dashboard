@@ -1,9 +1,9 @@
 .pomodoro {
-  width: 80%;
-  height: 80%;
+  width: 75%;
+  height: 75%;
   background-color: var(--forth);
   position: absolute;
-  top: 50%;
+  top: 57%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 5;

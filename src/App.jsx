@@ -1,40 +1,38 @@
 import "./App.css";
 import FullPage from "./components/FullPage";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { FPcontext } from "./context/FullPageContext";
 import { useContext } from "react";
+import { useTheme } from "./context/ThemeContext";
+import WeatherClock from "./components/WeatherClock";
 
 function App() {
   const [first, setfirst] = useState("");
-
+  
   const { isFpActive, setisFpActive } = useContext(FPcontext);
 
+  const { theme,themes, toggleTheme } = useTheme();
+  const data = useTheme();
+  console.log("useTheme gives:", data);
   function clickHandler(e) {
     setfirst(e.target.className);
     setisFpActive(true);
   }
-  console.log(first);
 
   return (
     <>
       <div className="nav">
         <p>Productivity Dashboard</p>
-        <button className="theme">Theme</button>
+        <button onClick={toggleTheme} className="theme">
+          Theme
+        </button>
       </div>
+    
       <FullPage target={first} />
       <div id="main">
         <section className={isFpActive ? "all-Cards blurred" : "all-Cards"}>
           <div className="top">
-            <div className="weather">
-              <div className="left">
-                <div className="date">4 may, 2026</div>
-                <div className="day-time">sunday, 11:11:11 AM</div>
-                <div className="loc">Gujarat</div>
-              </div>
-              <div className="right">
-                <div className="temp">20 C</div>
-              </div>
-            </div>
+            <WeatherClock />
           </div>
           <div className="bottom">
             <div onClick={clickHandler} className="todo-list">
@@ -65,7 +63,7 @@ function App() {
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcTjqWR6MeKnHST7oPDfyuRMo8Se9UpLNYdA&s"
                 alt=""
               />
-              <span>Pomodoro Time</span>
+              <span>Pomodoro Timer</span>
             </div>
           </div>
         </section>

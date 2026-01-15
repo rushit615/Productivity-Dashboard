@@ -6,31 +6,40 @@
   background-color: var(--sec);
   border-radius: 10px;
   left: 50%;
-  top: 50%;
+  top: 55%;
   transform: translate(-50%, -50%);
   z-index: 10;
 }
-.close-btn-d {
+
+.close-btn-p {
   position: absolute;
-  right: 15px;
-  top: 15px;
+  right: 19px;
+  top: 19px;
 }
-.close-btn-d button {
+.close-btn-p button {
+  border-radius: 5px;
   font-size: 15px;
-  border-radius: 8px;
   padding: 8px 13px;
-  background-image: linear-gradient(var(--forth), var(--forth));
+  background-image: linear-gradient(var(--pri), var(--pri));
   color: var(--sec);
   transition: all 0.1s ease-in-out;
-
+  
   box-shadow: 2px 3px 25px #394496;
   border: none;
   outline: none;
+  transition:all .4s ease ;
 }
-.close-btn-d button:active {
+.close-btn-p button:active {
   scale: 0.97;
   background-image: radial-gradient(var(--forth), #252a52);
   color: rgb(230, 92, 92);
+}
+.close-btn-p button:hover{
+  box-shadow:.2px .2px 2px #5b3bcf ;
+  scale: 1.01;
+  border-radius: 20px;
+  color:lightpink;
+  transform: rotate(180deg);
 }
 .Daily-planner .daily-header {
   width: 100%;

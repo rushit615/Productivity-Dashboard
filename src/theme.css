@@ -8,7 +8,15 @@
 }
 body[data-theme="dark"] {
   /* Dark theme variables */
-  --color-background: #000000;
-  --color-text: #ffffff;
-  --color-primary: #8FBC8F;
+  --pri: #4a4a4a;
+  --sec: #1a77b1;
+  --ter: #cbcbcb;
+  --forth: #3c4754;
+}
+body[data-theme="dark2"] {
+  
+  --pri: #176B87;
+  --sec: #64CCC5;
+  --ter: #EEEEEE;
+  --forth: #053B50;
 }

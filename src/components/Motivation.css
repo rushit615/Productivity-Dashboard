@@ -5,7 +5,7 @@
   background: #2a538d;
   position: absolute;
   z-index: 1;
-  top: 50%;
+  top: 55%;
   left: 50%;
   transform: translate(-50%, -50%);
 }
@@ -40,8 +40,14 @@
 }
 .close-btn-m button:active {
   scale: 0.97;
-  background-image: radial-gradient(var(--forth), #252a52);
+  background-image: linear-gradient(var(--forth), #252a52);
   color: rgb(230, 92, 92);
+}
+.close-btn-m button:hover{
+  transform: rotate(180deg);
+ scale: 1.01;
+ border-radius: 30%;
+
 }
 
 .moti-container2 .header {
